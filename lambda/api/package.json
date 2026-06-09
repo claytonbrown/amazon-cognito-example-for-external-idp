@@ -21,8 +21,8 @@
   },
   "keywords": [],
   "devDependencies": {
-    "@aws-sdk/client-cognito-identity-provider": "^3.682.0",
-    "@aws-sdk/client-dynamodb": "^3.682.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1064.0",
+    "@aws-sdk/client-dynamodb": "^3.1064.0",
     "@types/aws-lambda": "^8.10.51",
     "@types/aws-serverless-express": "^3.3.3",
     "@types/chai": "^4.2.11",
@@ -33,18 +33,18 @@
     "@types/uuid": "^7.0.3",
     "chai": "^4.2.0",
     "copy-node-modules": "^1.1.1",
-    "dynamodb-local": "^0.0.31",
+    "dynamodb-local": "^0.0.38",
     "mocha": "^10.8.2",
-    "nyc": "^15.0.1",
+    "nyc": "^18.0.0",
     "ts-node": "^10.9.2",
     "tslint": "^6.1.2",
     "typescript": "^5.6.3"
   },
   "dependencies": {
-    "@aws-sdk/lib-dynamodb": "^3.685.0",
+    "@aws-sdk/lib-dynamodb": "^3.1064.0",
     "aws-serverless-express": "^3.3.8",
     "cors": "^2.8.5",
-    "express": "^4.21.2",
-    "uuid": "^8.0.0"
+    "express": "^5.2.1",
+    "uuid": "^14.0.0"
   }
 }
